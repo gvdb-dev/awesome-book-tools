@@ -2,6 +2,8 @@
 
 > Software and stores for keeping your own library of ebooks and audiobooks, as files you own.
 
+Open source tools link to their code, either from the name or from *source*.
+
 ## Contents
 
 - [Library managers](#library-managers)
@@ -19,7 +21,7 @@
 
 - [Calibre](https://calibre-ebook.com) - A comprehensive desktop application for organizing, converting, editing, and syncing large ebook libraries ([source](https://github.com/kovidgoyal/calibre)).
 - [Citadel](https://github.com/everydaythingssoftware/citadel) - A modern, fast desktop ebook manager designed to organize and browse local libraries.
-- [VoxCarrel](https://voxcarrel.com) - A native Mac app that brings your audiobooks, ebooks and comics together as one library, including the books you own on Audible and Kindle.
+- [VoxCarrel](https://voxcarrel.com) - A native Mac app that brings your audiobooks, ebooks and comics together as one library, including the books you own on Audible and Kindle ([source](https://github.com/gemglobalventures/voxcarrel)).
 
 ## Servers
 
