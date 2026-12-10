@@ -19,7 +19,7 @@
 
 - [Calibre](https://calibre-ebook.com) - A comprehensive desktop application for organizing, converting, editing, and syncing large ebook libraries ([source](https://github.com/kovidgoyal/calibre)).
 - [Citadel](https://github.com/everydaythingssoftware/citadel) - A modern, fast desktop ebook manager designed to organize and browse local libraries.
-- [VoxCarrel](https://voxcarrel.com) - A native Mac app for managing a personal library of audiobooks, ebooks and comics.
+- [VoxCarrel](https://voxcarrel.com) - A native Mac app that brings your audiobooks, ebooks and comics together as one library, including the books you own on Audible and Kindle.
 
 ## Servers
 
