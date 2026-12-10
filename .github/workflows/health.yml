@@ -1,0 +1,31 @@
+# Once a week, looks for dead links and abandoned projects. Keeps one issue up to date,
+# and closes it when there is nothing left to fix.
+name: health
+on:
+  schedule:
+    - cron: "23 4 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: health
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      TITLE: Links and projects to look at
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm run health
+      - name: Update the issue
+        run: |
+          issue=$(gh issue list --state open --author "app/github-actions" --json number,title --jq "map(select(.title == env.TITLE))[0].number // empty")
+          if [ -f report.md ]; then
+            if [ -n "$issue" ]; then gh issue edit "$issue" --body-file report.md
+            else gh issue create --title "$TITLE" --body-file report.md; fi
+          elif [ -n "$issue" ]; then
+            gh issue close "$issue" --comment "Nothing left to fix."
+          fi
