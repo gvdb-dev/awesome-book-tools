@@ -34,7 +34,7 @@ Open source tools link to their code, either from the name or from *source*.
 
 - [KOReader](https://koreader.rocks) - Open-source document viewer optimized for E-Ink devices like Kindle and Kobo ([source](https://github.com/koreader/koreader)).
 - [Readest](https://readest.com) - Open-source ebook reader featuring split-screen reading, deep customization, and cloud sync ([source](https://github.com/readest/readest)).
-- [Thorium Reader](https://thorium.edrlab.org) - An accessibility-focused desktop application for reading EPUBs, PDFs, and audiobooks ([source](https://github.com/edrlab/thorium-reader)).
+- [Thorium Reader](https://thorium.edrlab.org) - Accessibility-focused desktop application for reading EPUBs, PDFs, and audiobooks ([source](https://github.com/edrlab/thorium-reader)).
 
 ## Audiobook players
 
@@ -43,14 +43,14 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## Conversion and metadata
 
-- [Kepubify](https://pgaskin.net/kepubify/) - A fast command-line utility that converts standard EPUB files into Kobo's native KEPUB format ([source](https://github.com/pgaskin/kepubify)).
-- [m4b-tool](https://github.com/sandreas/m4b-tool) - A command-line utility for merging, splitting, and embedding chapter metadata into M4B audiobook files.
-- [Sigil](https://sigil-ebook.com) - A multi-platform, open-source visual and code editor for creating and modifying EPUB ebooks ([source](https://github.com/Sigil-Ebook/Sigil)).
+- [Kepubify](https://pgaskin.net/kepubify/) - Fast command-line utility that converts standard EPUB files into Kobo's native KEPUB format ([source](https://github.com/pgaskin/kepubify)).
+- [m4b-tool](https://github.com/sandreas/m4b-tool) - Command-line utility for merging, splitting, and embedding chapter metadata into M4B audiobook files.
+- [Sigil](https://sigil-ebook.com) - Multi-platform, open-source visual and code editor for creating and modifying EPUB ebooks ([source](https://github.com/Sigil-Ebook/Sigil)).
 
 ## Highlights and notes
 
-- [Obsidian Kindle Plugin](https://github.com/hadynz/obsidian-kindle-plugin) - A community plugin that automatically imports and syncs Kindle book highlights and notes into Obsidian vaults.
-- [Obsidian KOReader highlights](https://github.com/Edo78/obsidian-koreader-sync) - A plugin that extracts and formats reading highlights and annotations from KOReader into Obsidian markdown files.
+- [Obsidian Kindle Plugin](https://github.com/hadynz/obsidian-kindle-plugin) - Community plugin that automatically imports and syncs Kindle book highlights and notes into Obsidian vaults.
+- [Obsidian KOReader highlights](https://github.com/Edo78/obsidian-koreader-sync) - Plugin that extracts and formats reading highlights and annotations from KOReader into Obsidian markdown files.
 - [Readwise](https://readwise.io) - Paid service that aggregates highlights from Kindle, Kobo, and web articles into one place and syncs them to note-taking apps.
 
 ## Reading trackers
@@ -60,9 +60,9 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## DRM-free ebook stores
 
-- [Leanpub](https://leanpub.com) - An online storefront specializing in in-progress and DRM-free technical, programming, and business ebooks.
-- [Smashwords](https://www.smashwords.com) - A major independent ebook retailer and distributor offering thousands of DRM-free indie titles.
-- [Weightless Books](https://weightlessbooks.com) - An independent online bookstore focused on DRM-free science fiction, fantasy, and speculative fiction ebooks and magazines.
+- [Leanpub](https://leanpub.com) - Online storefront specializing in in-progress and DRM-free technical, programming, and business ebooks.
+- [Smashwords](https://www.smashwords.com) - Major independent ebook retailer and distributor offering thousands of DRM-free indie titles.
+- [Weightless Books](https://weightlessbooks.com) - Independent online bookstore focused on DRM-free science fiction, fantasy, and speculative fiction ebooks and magazines.
 
 ## DRM-free audiobook stores
 
@@ -71,9 +71,9 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## Free and public domain
 
-- [LibriVox](https://librivox.org) - A volunteer-run digital library providing free public domain audiobooks read by human narrators.
+- [LibriVox](https://librivox.org) - Volunteer-run digital library providing free public domain audiobooks read by human narrators.
 - [Project Gutenberg](https://www.gutenberg.org) - The oldest digital library offering plain-text and basic EPUB public domain ebooks.
-- [Standard Ebooks](https://standardebooks.org) - A volunteer-driven project that produces modern editions of public domain ebooks.
+- [Standard Ebooks](https://standardebooks.org) - Volunteer-driven project that produces modern editions of public domain ebooks.
 
 ## Contributing
 
