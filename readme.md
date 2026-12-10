@@ -20,7 +20,7 @@ Open source tools link to their code, either from the name or from *source*.
 ## Library managers
 
 - [Calibre](https://calibre-ebook.com) - Desktop application for organizing, converting, editing, and syncing large ebook libraries ([source](https://github.com/kovidgoyal/calibre)).
-- [Citadel](https://github.com/everydaythingssoftware/citadel) - Modern, fast desktop ebook manager designed to organize and browse local libraries.
+- [Citadel](https://github.com/everydaythingssoftware/citadel) - Modern desktop ebook manager designed to organize and browse local libraries.
 - [VoxCarrel](https://voxcarrel.com) - Native Mac app that brings your audiobooks, ebooks and comics together as one library, including the books you own on Audible and Kindle ([source](https://github.com/gemglobalventures/voxcarrel)).
 
 ## Servers
@@ -34,7 +34,7 @@ Open source tools link to their code, either from the name or from *source*.
 
 - [KOReader](https://koreader.rocks) - Open-source document viewer optimized for E-Ink devices like Kindle and Kobo ([source](https://github.com/koreader/koreader)).
 - [Readest](https://readest.com) - Open-source ebook reader featuring split-screen reading, deep customization, and cloud sync ([source](https://github.com/readest/readest)).
-- [Thorium Reader](https://thorium.edrlab.org) - A clean, accessibility-focused desktop application for reading EPUBs, PDFs, and audiobooks ([source](https://github.com/edrlab/thorium-reader)).
+- [Thorium Reader](https://thorium.edrlab.org) - An accessibility-focused desktop application for reading EPUBs, PDFs, and audiobooks ([source](https://github.com/edrlab/thorium-reader)).
 
 ## Audiobook players
 
@@ -51,12 +51,12 @@ Open source tools link to their code, either from the name or from *source*.
 
 - [Obsidian Kindle Plugin](https://github.com/hadynz/obsidian-kindle-plugin) - A community plugin that automatically imports and syncs Kindle book highlights and notes into Obsidian vaults.
 - [Obsidian KOReader highlights](https://github.com/Edo78/obsidian-koreader-sync) - A plugin that extracts and formats reading highlights and annotations from KOReader into Obsidian markdown files.
-- [Readwise](https://readwise.io) - A paid service that aggregates highlights from Kindle, Kobo, and web articles into one place and syncs them to note-taking apps.
+- [Readwise](https://readwise.io) - Paid service that aggregates highlights from Kindle, Kobo, and web articles into one place and syncs them to note-taking apps.
 
 ## Reading trackers
 
-- [BookLogr](https://booklogr.app) - A self-hosted, open-source web app for tracking your reading progress and personal book collection ([source](https://github.com/Mozzo1000/booklogr)).
-- [Openreads](https://github.com/mateusz-bak/openreads) - A privacy-friendly, open-source mobile app for logging books, tracking reading stats, and managing reading lists.
+- [BookLogr](https://booklogr.app) - Self-hosted, open-source web app for tracking your reading progress and personal book collection ([source](https://github.com/Mozzo1000/booklogr)).
+- [Openreads](https://github.com/mateusz-bak/openreads) - Privacy-friendly, open-source mobile app for logging books, tracking reading stats, and managing reading lists.
 
 ## DRM-free ebook stores
 
@@ -66,14 +66,14 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## DRM-free audiobook stores
 
-- [Downpour](https://www.downpour.com) - An audiobook retailer and rental service offering DRM-free MP3 and M4B downloads, though some titles play only in its app.
-- [Libro.fm](https://libro.fm) - An audiobook store that sells DRM-free files while sharing profits directly with your chosen local independent bookstore.
+- [Downpour](https://www.downpour.com) - Audiobook retailer and rental service offering DRM-free MP3 and M4B downloads, though some titles play only in its app.
+- [Libro.fm](https://libro.fm) - Audiobook store that sells DRM-free files while sharing profits directly with your chosen local independent bookstore.
 
 ## Free and public domain
 
 - [LibriVox](https://librivox.org) - A volunteer-run digital library providing free public domain audiobooks read by human narrators.
-- [Project Gutenberg](https://www.gutenberg.org) - The oldest digital library offering over 70,000 free, plain-text and basic EPUB public domain ebooks.
-- [Standard Ebooks](https://standardebooks.org) - A volunteer-driven project that produces carefully formatted, typographically rich, and modern editions of public domain ebooks.
+- [Project Gutenberg](https://www.gutenberg.org) - The oldest digital library offering plain-text and basic EPUB public domain ebooks.
+- [Standard Ebooks](https://standardebooks.org) - A volunteer-driven project that produces modern editions of public domain ebooks.
 
 ## Contributing
 
