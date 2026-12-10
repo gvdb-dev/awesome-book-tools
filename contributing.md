@@ -4,7 +4,7 @@ Add one tool or store per pull request, or open an issue with a link if that is 
 
 ## What belongs here
 
-- It helps people keep, read, listen to, organise or buy books as files they own.
+- It helps people keep, read, listen to, organise or buy books as files they own, or keep their own record of what they read.
 - It is maintained: an update in the last year, or plainly finished and still working.
 - It has documentation good enough for a newcomer.
 - You have used it, or can say why it is worth someone's time.

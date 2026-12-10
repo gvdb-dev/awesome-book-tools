@@ -10,6 +10,7 @@
 - [Audiobook players](#audiobook-players)
 - [Conversion and metadata](#conversion-and-metadata)
 - [Highlights and notes](#highlights-and-notes)
+- [Reading trackers](#reading-trackers)
 - [DRM-free ebook stores](#drm-free-ebook-stores)
 - [DRM-free audiobook stores](#drm-free-audiobook-stores)
 - [Free and public domain](#free-and-public-domain)
@@ -25,6 +26,8 @@
 ## Conversion and metadata
 
 ## Highlights and notes
+
+## Reading trackers
 
 ## DRM-free ebook stores
 
