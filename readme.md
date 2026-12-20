@@ -40,6 +40,7 @@ Open source tools link to their code, either from the name or from *source*.
 ## Audiobook players
 
 - [BookPlayer](https://github.com/TortugaPower/BookPlayer) - Open-source iOS player built for listening to DRM-free local audiobook files.
+- [Gleeman](https://gleemanapp.com) - Open-source iOS player with emphasis on bookmarking and note taking from audiobooks ([source](https://github.com/gvdb-dev/gleeman)).
 - [Voice](https://voice.woitaschek.de) - Open-source Android audiobook player with smart rewind and folder-based library organization ([source](https://github.com/PaulWoitaschek/Voice)).
 
 ## Conversion and metadata
