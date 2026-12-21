@@ -65,7 +65,8 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## AI Skills and apps
 
-- [epub-creator]() - a Claude skill to create ePub 3 e-books with chapters, TOC, and metadata ([source](https://github.com/inbharatai/claude-skills)).
+- [ebook publishing skill](https://github.com/arturseo-geo/ebook-publishing-skill) - ebook and audiobook self-publishing skill for Claude ([source](https://github.com/arturseo-geo/ebook-publishing-skill)).
+- [epub-creator](https://github.com/inbharatai/claude-skills) - a Claude skill to create ePub 3 e-books with chapters, TOC, and metadata ([source](https://github.com/inbharatai/claude-skills)).
 
 ## DRM-free ebook stores
 
