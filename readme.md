@@ -13,6 +13,7 @@ Open source tools link to their code, either from the name or from *source*.
 - [Conversion and metadata](#conversion-and-metadata)
 - [Highlights and notes](#highlights-and-notes)
 - [Reading trackers](#reading-trackers)
+- [AI Skills and apps](#ai-skills-and-apps)
 - [DRM-free ebook stores](#drm-free-ebook-stores)
 - [DRM-free audiobook stores](#drm-free-audiobook-stores)
 - [Free and public domain](#free-and-public-domain)
@@ -61,6 +62,10 @@ Open source tools link to their code, either from the name or from *source*.
 
 - [BookLogr](https://booklogr.app) - Self-hosted, open-source web app for tracking your reading progress and personal book collection ([source](https://github.com/Mozzo1000/booklogr)).
 - [Openreads](https://github.com/mateusz-bak/openreads) - Privacy-friendly, open-source mobile app for logging books, tracking reading stats, and managing reading lists.
+
+## AI Skills and apps
+
+- [epub-creator]() - a Claude skill to create ePub 3 e-books with chapters, TOC, and metadata ([source](https://github.com/inbharatai/claude-skills)).
 
 ## DRM-free ebook stores
 
