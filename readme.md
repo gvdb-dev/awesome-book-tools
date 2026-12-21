@@ -22,6 +22,7 @@ Open source tools link to their code, either from the name or from *source*.
 
 - [Calibre](https://calibre-ebook.com) - Desktop application for organizing, converting, editing, and syncing large ebook libraries ([source](https://github.com/kovidgoyal/calibre)).
 - [Citadel](https://github.com/everydaythingssoftware/citadel) - Modern desktop ebook manager designed to organize and browse local libraries.
+- [EBook Tools](https://github.com/na--/ebook-tools) - A collection of shell scripts for the organization and management of large ebook collections ([source](https://github.com/na--/ebook-tools)).
 - [VoxCarrel](https://voxcarrel.com) - Native Mac app that brings your audiobooks, ebooks and comics together as one library, including the books you own on Audible and Kindle ([source](https://github.com/gemglobalventures/voxcarrel)).
 
 ## Servers
