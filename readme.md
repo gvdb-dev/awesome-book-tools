@@ -22,7 +22,6 @@ Open source tools link to their code, either from the name or from *source*.
 
 - [Calibre](https://calibre-ebook.com) - Desktop application for organizing, converting, editing, and syncing large ebook libraries ([source](https://github.com/kovidgoyal/calibre)).
 - [Citadel](https://github.com/everydaythingssoftware/citadel) - Modern desktop ebook manager designed to organize and browse local libraries.
-- [EBook Tools](https://github.com/na--/ebook-tools) - A collection of shell scripts for the organization and management of large ebook collections ([source](https://github.com/na--/ebook-tools)).
 - [VoxCarrel](https://voxcarrel.com) - Native Mac app that brings your audiobooks, ebooks and comics together as one library, including the books you own on Audible and Kindle ([source](https://github.com/gemglobalventures/voxcarrel)).
 
 ## Servers
@@ -52,7 +51,7 @@ Open source tools link to their code, either from the name or from *source*.
 - [BookMend](https://gvdb.dev/apps/bookmend/) - Open-source command-line tool and Swift library for the Mac. It finds and mends damaged audiobook files (M4B, M4A, MP3). Licence Apache 2.0 ([source](https://github.com/gvdb-dev/bookmend)).
 - [Kepubify](https://pgaskin.net/kepubify/) - Fast command-line utility that converts standard EPUB files into Kobo's native KEPUB format ([source](https://github.com/pgaskin/kepubify)).
 - [m4b-tool](https://github.com/sandreas/m4b-tool) - Command-line utility for merging, splitting, and embedding chapter metadata into M4B audiobook files.
-- [Open Book Translation Glossaries](https://github.com/Swanlament/open-book-translation-glossaries) - Provides CC0 glossaries and a checklist for checking names and terminology when translating EPUB files.
+- [Open Book Translation Glossaries](https://github.com/seka-one/open-book-translation-glossaries) - Provides CC0 glossaries and a checklist for checking names and terminology when translating EPUB files.
 - [Sigil](https://sigil-ebook.com) - Multi-platform, open-source visual and code editor for creating and modifying EPUB ebooks ([source](https://github.com/Sigil-Ebook/Sigil)).
 
 ## Highlights and notes
@@ -94,4 +93,4 @@ Suggestions are welcome, by pull request or by issue. The [contribution guidelin
 
 ## Footnotes
 
-The maintainer of this list also makes VoxCarrel. It is held to the same rules as every other entry.
+The maintainer of this list also makes VoxCarrel, Gleeman and BookMend. They are held to the same rules as every other entry.
