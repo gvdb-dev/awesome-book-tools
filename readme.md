@@ -62,6 +62,7 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## Reading trackers
 
+- [AllCheck](https://allcheck.app/) - Closed-source free web app for logging the books you read alongside films, TV and games, with Goodreads CSV import and JSON export.
 - [BookLogr](https://booklogr.app) - Self-hosted, open-source web app for tracking your reading progress and personal book collection ([source](https://github.com/Mozzo1000/booklogr)).
 - [Openreads](https://github.com/mateusz-bak/openreads) - Privacy-friendly, open-source mobile app for logging books, tracking reading stats, and managing reading lists.
 
