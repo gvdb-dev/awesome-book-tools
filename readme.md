@@ -36,6 +36,7 @@ Open source tools link to their code, either from the name or from *source*.
 
 - [Book Conqueror](https://bookconqueror.com) - Closed-source Mac app for reading PDF books, with free highlight export to Markdown, Obsidian, Logseq, and Readwise.
 - [Foliate](https://github.com/johnfactotum/foliate) - Open-source GTK4 e-book reader, it renders EPUB, MOBI, AZW3, CBZ, and PDF files ([source](https://github.com/johnfactotum/foliate)).
+- [Kerno](https://readkerno.com) - Browser-based offline reader for DRM-free EPUB, PDF, FB2, MOBI, and CBZ files with highlights, notes, search, and read aloud. Books never leave your device.
 - [KOReader](https://koreader.rocks) - Open-source document viewer optimized for E-Ink devices like Kindle and Kobo ([source](https://github.com/koreader/koreader)).
 - [Readest](https://readest.com) - Open-source ebook reader featuring split-screen reading, deep customization, and cloud sync ([source](https://github.com/readest/readest)).
 - [Thorium Reader](https://thorium.edrlab.org) - Accessibility-focused desktop application for reading EPUBs, PDFs, and audiobooks ([source](https://github.com/edrlab/thorium-reader)).
