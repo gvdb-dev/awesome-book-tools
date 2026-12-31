@@ -33,6 +33,7 @@ Open source tools link to their code, either from the name or from *source*.
 - [Issued](https://useissued.com) - Self-hosted comic library server that lets you read comics in a browser or via OPDS while preserving your existing folder structure ([source](https://github.com/metalogico/issued)).
 - [Kavita](https://www.kavitareader.com) - Self-hosted digital library server built for reading manga, comics, and ebooks in a browser ([source](https://github.com/Kareadita/Kavita)).
 - [Komga](https://komga.org) - Self-hosted media server for organizing and streaming comic book, manga, and graphic novel archives ([source](https://github.com/gotson/komga)).
+- [PocketFlow for PocketBook](https://ealol2142.github.io/PocketFlow/) - Runs on a PocketBook e-reader so you can send EPUBs and PDFs over Wi-Fi from a browser or mount the reader as a WebDAV drive ([source](https://github.com/ealol2142/PocketFlow)).
 
 ## Reading apps
 
