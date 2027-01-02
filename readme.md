@@ -50,8 +50,15 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## Audiobook players
 
-- [BookPlayer](https://github.com/TortugaPower/BookPlayer) - Open-source iOS player built for listening to DRM-free local audiobook files.
+- [Absorb](https://github.com/pounat/absorb) - Open-source audiobook and ebook app for your own Audiobookshelf or BookOrbit server, on Android, iPhone and Windows, with read along, CarPlay and Android Auto.
+- [AudioBooth](https://github.com/AudioBooth/AudioBooth) - Open-source iPhone, Mac and Apple Watch player for your own Audiobookshelf server, with an equaliser, volume levelling and read along.
+- [BookPlayer](https://bookplayer.app) - Open-source player for DRM-free audiobook files on iPhone and Android, with bookmarks, CarPlay and Android Auto ([source](https://github.com/TortugaPower/BookPlayer)).
 - [Gleeman](https://gleemanapp.com) - A free iPhone player for your own audiobooks. Press Mark to keep a passage in the book's own words, read along, and see who's who without spoilers ([source](https://github.com/gvdb-dev/gleeman)).
+- [Lissen](https://lissenapp.org) - Open-source Android player for your own Audiobookshelf server, kept simple and made only for listening ([source](https://github.com/GrakovNe/lissen-android)).
+- [Listen Audiobook Player](https://play.google.com/store/apps/details?id=com.acmeandroid.listen) - Paid Android player for your own files, with an equaliser, volume levelling and downloads from Plex and Audiobookshelf.
+- [plappa](https://plappa.me) - Player for iPhone that plays audiobooks from your own Jellyfin, Emby or Audiobookshelf server, with CarPlay. Closed source, and offline listening is paid.
+- [Prologue](https://prologue.audio) - Player for iPhone and Android that plays audiobooks from your own Plex or Audiobookshelf server, with read along and an equaliser. Closed source.
+- [Smart AudioBook Player](https://play.google.com/store/apps/details?id=ak.alizandro.smartaudiobookplayer) - Android player for your own files, with bookmarks, a sleep timer and a list of characters for each book. Closed source.
 - [Voice](https://voice.woitaschek.de) - Open-source Android audiobook player with smart rewind and folder-based library organization ([source](https://github.com/PaulWoitaschek/Voice)).
 
 ## Conversion and metadata
